@@ -41,7 +41,7 @@ Here the teexGraph listener expects friendly input; faulty parameter types can c
 The output of a command can be:
 
 * A single value of type `int` or `double`. 
-* An output of the form `distribution`; a list of pairs 'value frequency' separated by whitespace. * 
+* An output of the form `distribution`; a list of pairs 'value frequency' separated by whitespace. 
 * An output of the form `nodelist`; a list of nodes separated by whitespace. 
 * An output of the form `nodevalues`; a list of pairs 'nodeId value' separated by whitespace. 
 
