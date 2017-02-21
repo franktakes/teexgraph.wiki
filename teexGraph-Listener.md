@@ -40,10 +40,10 @@ Here the teexGraph listener expects friendly input; faulty parameter types can c
 
 ### Parameter-free commands
 
-* `FWS0` nodes: `int` number of nodes.
-* `FWS0` edges: `int` number of esges.
-* `FWS0` selfedges: `int` number of self-loops.
-* `FWS0` density `double` fraction of edges compared to the maximum number of edges.
+* `[FWS0]` nodes: `int` number of nodes.
+* `[FWS0]` edges: `int` number of esges.
+* `[FWS0[` selfedges: `int` number of self-loops.
+* `[FWS0]` density `double` fraction of edges compared to the maximum number of edges.
 * `FWS0` reciprocity `double` fraction of links that is symmetric (in a directed network).
 * `FWS0` averagedegree: `double` average number of (outgoing) connections of a node.
 * `FWS0` graph_clustering: `double` graph clustering coefficient, i.e., the percentage of closed triangles.
