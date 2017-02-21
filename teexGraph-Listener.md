@@ -41,7 +41,7 @@ Here the teexGraph listener expects friendly input; faulty parameter types can c
 ### Parameter-free commands applicable to full network or largest component
 
 * nodes: `int` number of nodes.
-* edges: `int` number of esges.
+* edges: `int` number of edges.
 * selfedges: `int` number of self-loops.
 * density `double` fraction of edges compared to the maximum number of edges.
 * reciprocity `double` fraction of links that is symmetric (in a directed network).
