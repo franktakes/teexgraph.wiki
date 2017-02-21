@@ -33,18 +33,19 @@ Any log messages or errors in executing the given commands are written to respec
 
 ## Commands
 
-Commands can be preceded by `scc_` or `wcc_` to indicate that they should be applied to the largest strongly connected component (directed graphs) or the largest weakly connected component (directed and undirected graphs). 
+Commands can be preceded by `scc_` or `wcc_` to indicate that they should be applied to the largest strongly connected component (directed graphs) or the largest weakly connected component (directed and undirected graphs). If ommitted, they are computed on the entire network. 
+
 Some commands have parameters; in such cases this parameter is expected to be of the correct type. 
 Here the teexGraph listener expects friendly input; faulty parameter types can cause unexpected behavior. 
 
 ### Parameter-free commands
 
-* nodes: `int` number of nodes 
-* edges: `int` number of esges
-* selfedges: `int` number of self-loops
-* density `double` fraction of edges compared to the maximum number of edges
-* reciprocity `double` fraction of links that is symmetric (in a directed network)
-* averagedegree: `double` average number of (outgoing) connections of a node
-* graph_clustering
-* avg_local_clustering
+* nodes: `int` number of nodes.
+* edges: `int` number of esges.
+* selfedges: `int` number of self-loops.
+* density `double` fraction of edges compared to the maximum number of edges.
+* reciprocity `double` fraction of links that is symmetric (in a directed network).
+* averagedegree: `double` average number of (outgoing) connections of a node.
+* graph_clustering: `double` graph clustering coefficient, i.e., the percentage of closed triangles.
+* avg_local_clustering: `double` average local clustering coefficient, i.e., the average of the percentage of closed triangles among the neighbors of each node.
 
