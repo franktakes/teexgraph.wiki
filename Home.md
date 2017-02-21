@@ -1,1 +1,1 @@
-Welcome to the teexgraph wiki!
+Welcome to the teexGraph wiki!
