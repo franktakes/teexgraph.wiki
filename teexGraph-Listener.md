@@ -38,20 +38,23 @@ Commands can be preceded by `scc_` or `wcc_` to indicate that they should be app
 Some commands have parameters; in such cases this parameter is expected to be of the correct type. 
 Here the teexGraph listener expects friendly input; faulty parameter types can cause unexpected behavior. 
 
-### Parameter-free commands
+### Parameter-free commands applicable to full network or largest component
 
-* `[FWS0]` nodes: `int` number of nodes.
-* `[FWS0]` edges: `int` number of esges.
-* `[FWS0[` selfedges: `int` number of self-loops.
-* `[FWS0]` density `double` fraction of edges compared to the maximum number of edges.
-* `FWS0` reciprocity `double` fraction of links that is symmetric (in a directed network).
-* `FWS0` averagedegree: `double` average number of (outgoing) connections of a node.
-* `FWS0` graph_clustering: `double` graph clustering coefficient, i.e., the percentage of closed triangles.
-* `FWS0` avg_local_clustering: `double` average local clustering coefficient, i.e., the average of the percentage of closed triangles among the neighbors of each node.
-* `.W.0` diameter: `int` maximal distance, i.e., length of a longest shortest path, i.e. maximal eccentricity over all nodes (undirected graphs only)
-* `.W.0` radius: `int` minimal eccentricity over all nodes (undirected graphs only)
-* `.W.0` periphery: `int` number of nodes with eccentricity equal to diameter (undirected graphs only)
-* `.W.0` center: `int` number of nodes with eccentricity equal to radius (undirected graphs only)
+* nodes: `int` number of nodes.
+* edges: `int` number of esges.
+* selfedges: `int` number of self-loops.
+* density `double` fraction of edges compared to the maximum number of edges.
+* reciprocity `double` fraction of links that is symmetric (in a directed network).
+* averagedegree: `double` average number of (outgoing) connections of a node.
+* graph_clustering: `double` graph clustering coefficient, i.e., the percentage of closed triangles.
+* avg_local_clustering: `double` average local clustering coefficient, i.e., the average of the percentage of closed triangles among the neighbors of each node.
+
+### Parameter-free commands applicable to the largest component of the network
+
+* diameter: `int` maximal distance, i.e., length of a longest shortest path, i.e. maximal eccentricity over all nodes (undirected graphs only)
+* radius: `int` minimal eccentricity over all nodes (undirected graphs only)
+* periphery: `int` number of nodes with eccentricity equal to diameter (undirected graphs only)
+* center: `int` number of nodes with eccentricity equal to radius (undirected graphs only)
 
 ### Parameterized commands
 
