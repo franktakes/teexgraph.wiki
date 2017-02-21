@@ -7,7 +7,7 @@ This will create an executable `teexgraph` that will accept standard input from 
 Apart from giving commands via keyboard input, it is of course also possible to input commands through a file.
 For example, if one has a file name `input.txt` containing
 
-   text
+    text
 
 Using standard input, one can give input to the teexGraph executable to compute certain network metrics or statistics.
 
