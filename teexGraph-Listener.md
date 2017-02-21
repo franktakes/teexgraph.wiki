@@ -16,7 +16,7 @@ By running
 
 `./teexgraph < input.txt > output.txt`
 
-The file `output.txt` will contain the values of the three metrics of which the value was queried:
+The file `output.txt` will contain the values of the three metrics of the network represented in the file `edgelist.tsv` of which the value was queried:
 
     2590 
     19306
