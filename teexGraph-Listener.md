@@ -72,5 +72,5 @@ When using these commands, parameters should be added, separated from the preced
 
 * load_directed [filename: `string`]: load a directed network from the edgelist provided in the file named 'filename'.
 * load_undirected [filename: `string`] load an undirected network from the edgelist provided in the file named 'filename'.
-* distance [source: `int` target: `int`]: `nodevalues` compute the distance from node 'source' to node 'target'.
+* distance [source: `int` target: `int`]: `int` computes the distance from node 'source' to node 'target'.
 * distances [source: `int`]: `nodevalues`  compute the distance from node 'source' to all other nodes.
