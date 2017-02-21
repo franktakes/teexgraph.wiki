@@ -39,12 +39,12 @@ Here the teexGraph listener expects friendly input; faulty parameter types can c
 
 ### Parameter-free commands
 
-    nodes: `int` number of nodes 
-    edges: `int` number of esges
-    selfedges
-    density `double` fraction of edges compared to the maximum number of edges
-    reciprocity `double` fraction of links that is symmetric (in a directed network)
-    averagedegree
-    graph_clustering
-    avg_local_clustering
+* nodes: `int` number of nodes 
+* edges: `int` number of esges
+* selfedges: `int` number of self-loops
+* density `double` fraction of edges compared to the maximum number of edges
+* reciprocity `double` fraction of links that is symmetric (in a directed network)
+* averagedegree: `double` average number of (outgoing) connections of a node
+* graph_clustering
+* avg_local_clustering
 
