@@ -38,9 +38,14 @@ Commands can be preceded by `scc_` or `wcc_` to indicate that they should be app
 Some commands have parameters; in such cases this parameter is expected to be of the correct type. 
 Here the teexGraph listener expects friendly input; faulty parameter types can cause unexpected behavior. 
 
+The output of a command can be a single value of type `int` or `double`. 
+An output of the form `distribution` is a list of pairs 'value frequency' separated by whitespace. 
+An output of the form `nodelist` is a list of nodes separated by whitespace. 
+An output of the form `nodevalues` is a list of pairs 'nodeId value' separated by whitespace. 
+
 ### Parameter-free commands 
 
-The following commands are applicable to full network or the largest weakly or strongly connected component
+The following commands are applicable to full network or the largest weakly (prepend `wcc_`) or strongly (prepend `scc_`) connected component:
 
 * nodes: `int` number of nodes.
 * edges: `int` number of edges.
@@ -50,6 +55,7 @@ The following commands are applicable to full network or the largest weakly or s
 * averagedegree: `double` average number of (outgoing) connections of a node.
 * graph_clustering: `double` graph clustering coefficient, i.e., the percentage of closed triangles.
 * avg_local_clustering: `double` average local clustering coefficient, i.e., the average of the percentage of closed triangles among the neighbors of each node.
+* dist_distri: `distribution` of pairwise node-to-node distances, from the frequency of nodes at distance 0 (qual to node count) to the frequency of nodes at distance 'diameter'.
 
 These metrics will automatically be applied to the largest (weakly) connected component of the network:
 
@@ -60,10 +66,11 @@ These metrics will automatically be applied to the largest (weakly) connected co
 
 ### Parameterized commands
 
-When using these commands, parameters should be added, separated from the preceding command by whitespace.
+When using these commands, parameters should be added, separated from the preceding command and from each other by whitespace.
 
-* load_directed [filename: `string`] load a directed network from the edgelist provided in the file named 'filename'
+* load_directed [filename: `string`]: load a directed network from the edgelist provided in the file named 'filename'
 * load_undirected [filename: `string`] load an undirected network from the edgelist provided in the file named 'filename'
-
+* distance [source: `int` target: `int`]: `node-values` compute the distance from node 'source' to node 'target'
+* distances [source: `int`]: `node-values`  compute the distance from node 'source' to all other nodes
 
 
