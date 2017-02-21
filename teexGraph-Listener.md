@@ -74,3 +74,4 @@ When using these commands, parameters should be added, separated from the preced
 * load_undirected [filename: `string`] load an undirected network from the edgelist provided in the file named 'filename'.
 * distance [source: `int` target: `int`]: `int` computes the distance from node 'source' to node 'target'.
 * distances [source: `int`]: `nodevalues`  compute the distance from node 'source' to all other nodes.
+* est_dist_distri [samplesize: `double`]: `distribution` frequency of pairwise node-to-node distances (like 'dist_distri'), but now with a parameter 'samplesize' that can be set to a value between 0 and 1 to indicate the percentage of nodes to be sampled, or to a value greater than 1 to indicate that exactly that many nodes need to be sampled. 
