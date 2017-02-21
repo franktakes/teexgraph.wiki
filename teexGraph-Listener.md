@@ -33,12 +33,12 @@ Any log messages or errors in executing the given commands are written to respec
 
 ## Commands
 
-Commands can be preceded by `scc_` or `wcc_` to indicate that they should be applied to the largest strongly connected component (directed graphs) or the largest weakly connected component (directed and undirected graphs). If ommitted, they are computed on the entire network. 
+Commands can be preceded by `scc_` or `wcc_` to indicate that they should be applied to the largest strongly connected component (directed graphs) or the largest weakly connected component (directed and undirected graphs). If omitted, the metrics are computed on the entire network. 
 
-Some commands have parameters; in such cases this parameter is expected to be of the correct type. 
+Some commands have *parameters*; in such cases this parameter is expected to be of the correct type. 
 Here the teexGraph listener expects friendly input; faulty parameter types can cause unexpected behavior. 
 
-The output of a command can be:
+The *output* of a command can be:
 
 * A single value of type `int` or `double`. 
 * An output of the form `distribution`; a list of pairs 'value frequency' separated by whitespace. 
