@@ -57,7 +57,7 @@ The following commands are applicable to full network or the largest weakly (pre
 * averagedegree: `double` average number of (outgoing) connections of a node.
 * graph_clustering: `double` graph clustering coefficient, i.e., the percentage of closed triangles.
 * avg_local_clustering: `double` average local clustering coefficient, i.e., the average of the percentage of closed triangles among the neighbors of each node.
-* dist_distri: `distribution` of pairwise node-to-node distances, from the frequency of nodes at distance 0 (qual to node count) to the frequency of nodes at distance 'diameter'.
+* dist_distri: `distribution` frequency of pairwise node-to-node distances, from the count of nodes at distance 0 (this count is equal to node count) to the frequency of nodes at maximal distance 'diameter' (this count is equal to the periphery size).
 
 These metrics will automatically be applied to the largest (weakly) connected component of the network:
 
@@ -70,9 +70,7 @@ These metrics will automatically be applied to the largest (weakly) connected co
 
 When using these commands, parameters should be added, separated from the preceding command and from each other by whitespace.
 
-* load_directed [filename: `string`]: load a directed network from the edgelist provided in the file named 'filename'
-* load_undirected [filename: `string`] load an undirected network from the edgelist provided in the file named 'filename'
-* distance [source: `int` target: `int`]: `node-values` compute the distance from node 'source' to node 'target'
-* distances [source: `int`]: `node-values`  compute the distance from node 'source' to all other nodes
-
-
+* load_directed [filename: `string`]: load a directed network from the edgelist provided in the file named 'filename'.
+* load_undirected [filename: `string`] load an undirected network from the edgelist provided in the file named 'filename'.
+* distance [source: `int` target: `int`]: `nodevalues` compute the distance from node 'source' to node 'target'.
+* distances [source: `int`]: `nodevalues`  compute the distance from node 'source' to all other nodes.
