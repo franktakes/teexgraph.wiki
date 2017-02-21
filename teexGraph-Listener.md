@@ -55,8 +55,8 @@ Here the teexGraph listener expects friendly input; faulty parameter types can c
 
 ### Parameterized commands
 
-* load_directed [filename: `string`] load a directed network from the edgelist provided in the file named `filename`
-* load_undirected [filename: `string`] load an undirected network from the edgelist provided in the file named `filename`
+* load_directed [filename: `string`] load a directed network from the edgelist provided in the file named 'filename'
+* load_undirected [filename: `string`] load an undirected network from the edgelist provided in the file named 'filename'
 
 
 
