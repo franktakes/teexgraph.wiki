@@ -32,3 +32,19 @@ The file `output.txt` will contain the values of the three metrics of the networ
 Any log messages or errors in executing the given commands are written to respectively standard log (clog) and standard error (cerror).
 
 ## Commands
+
+Commands can be preceded by `scc_` or `wcc_` to indicate that they should be applied to the largest strongly connected component (directed graphs) or the largest weakly connected component (directed and undirected graphs). 
+Some commands have parameters; in such cases this parameter is expected to be of the correct type. 
+Here the teexGraph listener expects friendly input; faulty parameter types can cause unexpected behavior. 
+
+### Parameter-free commands
+
+nodes: `int` number of nodes 
+edges: `int` number of esges
+selfedges
+density `double` fraction of edges compared to the maximum number of edges
+reciprocity `double` fraction of links that is symmetric (in a directed network)
+averagedegree
+graph_clustering
+avg_local_clustering
+
