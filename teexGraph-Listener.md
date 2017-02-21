@@ -4,10 +4,22 @@ To use the listener, instead of just typing `make`, compile the project using:
 `make listener`
 
 This will create an executable `teexgraph` that will accept standard input from the command line. 
-Apart from giving commands via keyboard input, it is of course also possible to input commands through a file.
+Apart from giving commands via keyboard input, it is of course also possible to input commands through a file via input/output redirection.
 For example, if one has a file name `input.txt` containing
 
-    text
+    load_undirected edgelist.tsv
+    nodes 
+    edges
+    wcc_density
 
-Using standard input, one can give input to the teexGraph executable to compute certain network metrics or statistics.
+By running 
+
+`./teexgraph < input.txt > output.txt`
+
+The file `output.txt` will contain the values of the three metrics of which the value was queried:
+
+    2590 
+    19306
+    0.00287912
+
 
