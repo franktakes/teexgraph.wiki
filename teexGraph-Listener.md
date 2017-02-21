@@ -53,5 +53,10 @@ Here the teexGraph listener expects friendly input; faulty parameter types can c
 * periphery: `int` number of nodes with eccentricity equal to diameter (undirected graphs only)
 * center: `int` number of nodes with eccentricity equal to radius (undirected graphs only)
 
-### Parameter-free commands
+### Parameterized commands
+
+* load_directed [filename: `string`] load a directed network from the edgelist provided in the file named `filename`
+* load_undirected [filename: `string`] load an undirected network from the edgelist provided in the file named `filename`
+
+
 
