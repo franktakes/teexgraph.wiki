@@ -1,9 +1,16 @@
 This page describes the functionality of the listener option in teexGraph. 
+
+## Installation
+
+The regular executable of teexGraph merely executes precompiled C++ code.
 To use the listener, instead of just typing `make`, compile the project using:
 
 `make listener`
 
-This will create an executable `teexgraph` that will accept standard input from the command line. 
+This will create an executable `teexgraph` that will execute commands and queries presented as standard input from the command line. 
+
+## Usage
+
 Apart from giving commands via keyboard input, it is of course also possible to input commands through a file via input/output redirection.
 For example, if one has a file name `input.txt` containing
 
