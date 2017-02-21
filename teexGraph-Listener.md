@@ -23,10 +23,12 @@ By running
 
 `./teexgraph < input.txt > output.txt`
 
-The file `output.txt` will contain the values of the three metrics of the network represented in the file `edgelist.tsv` of which the value was queried:
+The file `output.txt` will contain the values of the three metrics of the network represented in the file `edgelist.tsv` that was (silently) loaded on the first line:
 
     2590 
     19306
     0.00287912
 
+Any log messages or errors in executing the given commands are written to respectively standard log (clog) and standard error (cerror).
 
+## Commands
