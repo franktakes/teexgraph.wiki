@@ -74,6 +74,13 @@ These metrics will automatically be applied to the largest (weakly) connected co
 
 When using these commands, parameters should be added, separated from the preceding command and from eachother by whitespace.
 
+The *parameter* is of a particular type:
+
+* `string`: alphanumeric characters and punctuation, but no whitespace
+* `int`: an integer
+* `double` a number with decimals
+* `double` a number with decimals
+
 | Command       | Output    | Description  | Parameters   |
 | :------------ |:-------------:|:-------------|:-------------|
 | load_directed | None | load a directed network from the edgelist provided in the file named 'filename' | 1: filename: `string` |
