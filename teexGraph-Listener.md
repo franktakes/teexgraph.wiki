@@ -9,7 +9,7 @@ To use the listener, instead of just typing `make`, compile the project using:
 
 This will create an executable `teexgraph` that will execute commands and queries presented as standard input from the command line. 
 
-## Usage
+## Usage (input and output)
 
 Apart from giving commands via keyboard input, it is of course also possible to input commands through a file via input/output redirection.
 For example, if one has a file name `input.txt` containing
