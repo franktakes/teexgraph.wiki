@@ -49,17 +49,17 @@ The *output* of a command can be:
 
 The following commands are applicable to full network or the largest weakly (prepend `wcc_`) or strongly (prepend `scc_`) connected component:
 
-| Command       | Output type   | Description  |
-| :------------ |-------------| -----:|
-| nodes | `int` | number of nodes |
-| edges | `int` | number of edges |
-| selfedges | `int` | number of self-loops |
-| density | `double` | fraction of edges compared to the maximum number of edges |
-| reciprocity | `double` | fraction of links that is symmetric (in a directed network) |
-| averagedegree | `double` | average number of (outgoing) connections of a node |
-| graph_clustering | `double` | graph clustering coefficient, i.e., the percentage of closed triangles |
-| avg_local_clustering | `double` | average local clustering coefficient, i.e., the average of the percentage of closed triangles among the neighbors of each node |
-| dist_distri | `distribution` | frequency of pairwise node-to-node distances, from the count of nodes at distance  (this count is equal to node count) to the frequency of nodes at maximal distance 'diameter' (this count is equal to the periphery size) |
+| Command       | Output type   | Description  | Parameters   |
+| :------------ |:-------------:|:-------------|:-------------| 
+| nodes | `int` | number of nodes | None |
+| edges | `int` | number of edges | None |
+| selfedges | `int` | number of self-loops | None |
+| density | `double` | fraction of edges compared to the maximum number of edges | None |
+| reciprocity | `double` | fraction of links that is symmetric (in a directed network) | None |
+| averagedegree | `double` | average number of (outgoing) connections of a node | None |
+| graph_clustering | `double` | graph clustering coefficient, i.e., the percentage of closed triangles | None |
+| avg_local_clustering | `double` | average local clustering coefficient, i.e., the average of the percentage of closed triangles among the neighbors of each node | None |
+| dist_distri | `distribution` | frequency of pairwise node-to-node distances, from the count of nodes at distance  (this count is equal to node count) to the frequency of nodes at maximal distance 'diameter' (this count is equal to the periphery size) | None |
 
 These metrics will automatically be applied to the largest (weakly) connected component of the network:
 
