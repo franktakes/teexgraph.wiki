@@ -49,7 +49,7 @@ The *output* of a command can be:
 
 The following commands are applicable to full network or the largest weakly (prepend `wcc_`) or strongly (prepend `scc_`) connected component:
 
-| Command       | Output type   | Description  | Parameters   |
+| Command       | Output    | Description  | Parameters   |
 | :------------ |:-------------:|:-------------|:-------------| 
 | nodes | `int` | number of nodes | None |
 | edges | `int` | number of edges | None |
@@ -63,7 +63,7 @@ The following commands are applicable to full network or the largest weakly (pre
 
 These metrics will automatically be applied to the largest (weakly) connected component of the network:
 
-| Command       | Output type   | Description  | Parameters   |
+| Command       | Output    | Description  | Parameters   |
 | :------------ |:-------------:|:-------------|:-------------|
 | diameter | `int` | maximal distance, i.e., length of a longest shortest path, i.e. maximal eccentricity over all nodes (undirected graphs only) | None |
 | radius: | `int` | minimal eccentricity over all nodes (undirected graphs only) | None |
@@ -74,7 +74,7 @@ These metrics will automatically be applied to the largest (weakly) connected co
 
 When using these commands, parameters should be added, separated from the preceding command and from eachother by whitespace.
 
-| Command       | Output type   | Description  | Parameters   |
+| Command       | Output    | Description  | Parameters   |
 | :------------ |:-------------:|:-------------|:-------------|
 | load_directed | None | load a directed network from the edgelist provided in the file named 'filename' | 1: filename: `string` |
 | load_undirected | None | load an undirected network from the edgelist provided in the file named 'filename' | 1: filename: `string` |
