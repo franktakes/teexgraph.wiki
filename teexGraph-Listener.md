@@ -66,8 +66,8 @@ These metrics will automatically be applied to the largest (weakly) connected co
 | Command       | Output    | Description  | Parameters   |
 | :------------ |:-------------:|:-------------|:-------------|
 | diameter | `int` | maximal distance, i.e., length of a longest shortest path, i.e. maximal eccentricity over all nodes (undirected graphs only) | None |
-| radius: | `int` | minimal eccentricity over all nodes (undirected graphs only) | None |
-| periphery: | `int` | number of nodes with eccentricity equal to diameter (undirected graphs only) | None |
+| radius | `int` | minimal eccentricity over all nodes (undirected graphs only) | None |
+| periphery | `int` | number of nodes with eccentricity equal to diameter (undirected graphs only) | None |
 | center | `int` | number of nodes with eccentricity equal to radius (undirected graphs only) | None |
 
 ### Parameterized commands
@@ -78,6 +78,7 @@ When using these commands, parameters should be added, separated from the preced
 | :------------ |:-------------:|:-------------|:-------------|
 | load_directed | None | load a directed network from the edgelist provided in the file named 'filename' | 1: filename: `string` |
 | load_undirected | None | load an undirected network from the edgelist provided in the file named 'filename' | 1: filename: `string` |
+| setbinaryoutput | None | after executing this command, all outpts of type `nodevals` and `nodelist` will be in binary to 'filename' | 1: filename: `string` |
 | distance | `int` | computes the distance from node 'source' to node 'target' | 2: source: `int` and target: `int` |
 | distances | `nodevals` | compute the distance from node 'source' to all other nodes | 1: source: `int`
 | est_dist_distri | `distri` | frequency of pairwise node-to-node distances (like 'dist_distri'), but now with a parameter 'samplesize' that can be set to a value between 0 and 1 to indicate the percentage of nodes to be sampled, or to a value greater than 1 to indicate that exactly that many nodes need to be sampled | 1: samplesize: `double` |
