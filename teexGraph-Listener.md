@@ -49,7 +49,10 @@ The *output* of a command can be:
 
 The following commands are applicable to full network or the largest weakly (prepend `wcc_`) or strongly (prepend `scc_`) connected component:
 
-* nodes: `int` number of nodes.
+| Command        | Output type   | Description  |
+| ------------- |:-------------:| -----:|
+| nodes | `int` | number of nodes |
+
 * edges: `int` number of edges.
 * selfedges: `int` number of self-loops.
 * density `double` fraction of edges compared to the maximum number of edges.
