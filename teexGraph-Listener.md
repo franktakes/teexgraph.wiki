@@ -43,7 +43,7 @@ The *output* of a command can be:
 * A single value of type `int` or `double`. 
 * An output of the form `distribution`; a list of pairs 'value frequency' separated by whitespace. 
 * An output of the form `nodelist`; a list of nodes separated by whitespace. 
-* An output of the form `nodevalues`; a list of pairs 'nodeId value' separated by whitespace. 
+* An output of the form `nodevalues`; a list of pairs 'nodeID value' separated by whitespace. 
 
 ### Parameter-free commands 
 
@@ -68,7 +68,7 @@ These metrics will automatically be applied to the largest (weakly) connected co
 
 ### Parameterized commands
 
-When using these commands, parameters should be added, separated from the preceding command and from each other by whitespace.
+When using these commands, parameters should be added, separated from the preceding command and from eachother by whitespace.
 
 * load_directed [filename: `string`]: load a directed network from the edgelist provided in the file named 'filename'.
 * load_undirected [filename: `string`] load an undirected network from the edgelist provided in the file named 'filename'.
