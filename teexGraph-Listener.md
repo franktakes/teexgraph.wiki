@@ -43,7 +43,7 @@ The *output* of a command can be:
 * A single value of type `int` or `double`. 
 * An output of the form `distri`; a list of pairs 'value frequency' separated by whitespace. 
 * An output of the form `nodelist`; a list of nodes separated by whitespace. 
-* An output of the form `nodevalues`; a list of pairs 'nodeID value' separated by whitespace. 
+* An output of the form `nodevals`; a list of pairs 'nodeID value' separated by whitespace. 
 
 ### Parameter-free commands 
 
@@ -79,5 +79,5 @@ When using these commands, parameters should be added, separated from the preced
 | load_directed | None | load a directed network from the edgelist provided in the file named 'filename' | 1: filename: `string` |
 | load_undirected | None | load an undirected network from the edgelist provided in the file named 'filename' | 1: filename: `string` |
 | distance | `int` | computes the distance from node 'source' to node 'target' | 2: source: `int` and target: `int` |
-| distances | `nodevalues` | compute the distance from node 'source' to all other nodes | 1: source: `int`
+| distances | `nodevals` | compute the distance from node 'source' to all other nodes | 1: source: `int`
 | est_dist_distri | `distri` | frequency of pairwise node-to-node distances (like 'dist_distri'), but now with a parameter 'samplesize' that can be set to a value between 0 and 1 to indicate the percentage of nodes to be sampled, or to a value greater than 1 to indicate that exactly that many nodes need to be sampled | 1: samplesize: `double` |
