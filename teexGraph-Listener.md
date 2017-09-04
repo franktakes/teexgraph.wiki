@@ -58,7 +58,7 @@ The following commands are applicable to full network or the largest weakly (pre
 | reciprocity | `double` | fraction of links that is symmetric (in a directed network) | None |
 | averagedegree | `double` | average number of (outgoing) connections averaged over all nodes | None |
 | graph_clustering | `double` | graph clustering coefficient, i.e., the percentage of closed triangles | None |
-| avg_local_clustering | `double` | average local clustering coefficient, i.e., the average of the percentage of closed triangles among the neighbors of each node | None |
+| avg_local_clustering | `double` | average local clustering coefficient, i.e., the average of the percentage of closed triangles among the neighbors of a node, averaged over all nodes | None |
 | dist_distri | `distri` | frequency of pairwise node-to-node distances, from the count of nodes at distance '0'  (this count is equal to node count) to the frequency of nodes at maximal distance 'diameter' (this count is equal to the periphery size) | None |
 
 These metrics will automatically be applied to the largest (weakly) connected component of the network:
