@@ -56,7 +56,7 @@ The following commands are applicable to full network or the largest weakly (pre
 | selfedges | `int` | number of self-loops | None |
 | density | `double` | fraction of edges compared to the maximum number of edges | None |
 | reciprocity | `double` | fraction of links that is symmetric (in a directed network) | None |
-| averagedegree | `double` | average number of (outgoing) connections of a node | None |
+| averagedegree | `double` | average number of (outgoing) connections averaged over all nodes | None |
 | graph_clustering | `double` | graph clustering coefficient, i.e., the percentage of closed triangles | None |
 | avg_local_clustering | `double` | average local clustering coefficient, i.e., the average of the percentage of closed triangles among the neighbors of each node | None |
 | dist_distri | `distri` | frequency of pairwise node-to-node distances, from the count of nodes at distance '0'  (this count is equal to node count) to the frequency of nodes at maximal distance 'diameter' (this count is equal to the periphery size) | None |
@@ -85,8 +85,7 @@ The *parameter* is of a particular type:
 | :------------ |:-------------:|:-------------|:-------------|
 | load_directed | None | load a directed network from the edgelist provided in the file named 'filename' | 1: filename: `string` |
 | load_undirected | None | load an undirected network from the edgelist provided in the file named 'filename' | 1: filename: `string` |
-| setbinaryoutput | None | after executing this command, all outpts of type `nodevals` and `nodelist` will be in binary to 'filename' (and the rest to standard output) | 1: filename: `string` |
-| setstdoutput | None | after executing this command, all outputs will be to standard output (reverting the 'setbinaryoutput' command) | 1: filename: `string` |
+| set_binary_output | None | after executing this command, all outpts of type `nodevals` and `nodelist` will be in binary to 'filename' (and the rest to standard output), give 0 as parameter to revert to standard output | 1: filename: `string` |
 | distance | `int` | computes the distance from node 'source' to node 'target' | 2: source: `int` and target: `int` |
 | distances | `nodevals` | compute the distance from node 'source' to all other nodes | 1: source: `int`
 | est_dist_distri | `distri` | frequency of pairwise node-to-node distances (like 'dist_distri'), but now with a parameter 'samplesize' that can be set to a value between 0 and 1 to indicate the percentage of nodes to be sampled, or to a value greater than 1 to indicate that exactly that many nodes need to be sampled | 1: samplesize: `double` |
