@@ -76,6 +76,11 @@ These metrics will automatically be applied to the largest (weakly) connected co
 | periphery | `int` | number of nodes with eccentricity equal to diameter (undirected graphs only) | None |
 | center | `int` | number of nodes with eccentricity equal to radius (undirected graphs only) | None |
 | eccentricity_distri | `distri` | distribution of the node eccentricity values | None |
+| eccentricity_centrality | `nodevals` | eccentricity centrality value of each node | None |
+| closeness_centrality | `nodevals` | closeness centrality value of each node | None |
+| betweenness_centrality | `nodevals` | closeness centrality value of each node | None |
+| est_betweenness_centrality | `nodevals` | closeness centrality value of each node. if the parameter p is 0 < `p` <= 1 then a `p`*100 percent random sample is used, if 1 < `p` > n then that many samples are used | 1 | 1: sample size `p`
+
 
 ### Parameterized commands
 
