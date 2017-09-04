@@ -60,6 +60,12 @@ The following commands are applicable to full network or the largest weakly (pre
 | graph_clustering | `double` | graph clustering coefficient, i.e., the percentage of closed triangles | None |
 | avg_local_clustering | `double` | average local clustering coefficient, i.e., the average of the percentage of closed triangles among the neighbors of a node, averaged over all nodes | None |
 | dist_distri | `distri` | frequency of pairwise node-to-node distances, from the count of nodes at distance '0'  (this count is equal to node count) to the frequency of nodes at maximal distance 'diameter' (this count is equal to the periphery size) | None |
+| wccsize_distri | `distri` | distribution of the sizes of the weakly connected components | None |
+| sccsize_distri | `distri` | distribution of the sizes of the weakly connected components | None |
+| deg_distri | `distri` | distribution of the node degrees | None |
+| local_clustering | `nodevals` | average local clustering coefficient of each node | None |
+| outdegree_centrality | `nodevals` | outdegree centrality value of each node | None |
+
 
 These metrics will automatically be applied to the largest (weakly) connected component of the network:
 
@@ -69,6 +75,7 @@ These metrics will automatically be applied to the largest (weakly) connected co
 | radius | `int` | minimal eccentricity over all nodes (undirected graphs only) | None |
 | periphery | `int` | number of nodes with eccentricity equal to diameter (undirected graphs only) | None |
 | center | `int` | number of nodes with eccentricity equal to radius (undirected graphs only) | None |
+| eccentricity_distri | `distri` | distribution of the node eccentricity values | None |
 
 ### Parameterized commands
 
