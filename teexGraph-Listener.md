@@ -45,6 +45,14 @@ The *output* of a command can be:
 * An output of the form `nodelist`; a list of nodes separated by whitespace. 
 * An output of the form `nodevals`; a list of pairs 'nodeID value' separated by whitespace. 
 
+## Binary output
+
+Larger output, such as those of type `nodelist` and `nodevals` can optionally be outputted to a file instead of standard output. The output filename can be set and unset as follows:
+
+| Command       | Output    | Description  | Parameters   |
+| :------------ |:-------------:|:-------------|:-------------|
+| set_binay_file_output | None | after executing this command, all outpts of type `nodevals` and `nodelist` will be in binary to 'filename' (and the rest to standard output). give 0 as filename parameter to revert to standard output | 1: filename: `string` |
+
 ### Parameter-free commands 
 
 The following commands are applicable to full network or the largest weakly (prepend `wcc_`) or strongly (prepend `scc_`) connected component:
