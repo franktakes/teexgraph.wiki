@@ -65,6 +65,7 @@ The following commands are applicable to full network or the largest weakly (pre
 | deg_distri | `distri` | distribution of the node degrees | None |
 | local_clustering | `nodevals` | average local clustering coefficient of each node | None |
 | outdegree_centrality | `nodevals` | outdegree centrality value of each node | None |
+| indegree_centrality | `nodevals` | indegree centrality value of each node | None |
 
 
 These metrics will automatically be applied to the largest (weakly) connected component of the network:
@@ -79,7 +80,8 @@ These metrics will automatically be applied to the largest (weakly) connected co
 | eccentricity_centrality | `nodevals` | eccentricity centrality value of each node | None |
 | closeness_centrality | `nodevals` | closeness centrality value of each node | None |
 | betweenness_centrality | `nodevals` | closeness centrality value of each node | None |
-| est_betweenness_centrality | `nodevals` | closeness centrality value of each node. if the parameter p is 0 < `p` <= 1 then a `p`*100 percent random sample is used, if 1 < `p` > n then that many samples are used | 1 | 1: sample size `p`
+| est_closeness_centrality | `nodevals` | estimated closeness centrality value of each node. if the parameter p is 0 < `p` <= 1 then a `p`*100 percent random sample is used, if 1 < `p` > n then that many samples are used | 1 | 1: sample size `p`
+| est_betweenness_centrality | `nodevals` | esimated betweenness centrality value of each node. if the parameter p is 0 < `p` <= 1 then a `p`*100 percent random sample is used, if 1 < `p` > n then that many samples are used | 1 | 1: sample size `p`
 
 
 ### Parameterized commands
@@ -97,7 +99,7 @@ The *parameter* is of a particular type:
 | :------------ |:-------------:|:-------------|:-------------|
 | load_directed | None | load a directed network from the edgelist provided in the file named 'filename' | 1: filename: `string` |
 | load_undirected | None | load an undirected network from the edgelist provided in the file named 'filename' | 1: filename: `string` |
-| set_binary_output | None | after executing this command, all outpts of type `nodevals` and `nodelist` will be in binary to 'filename' (and the rest to standard output), give 0 as parameter to revert to standard output | 1: filename: `string` |
+| set_binay_file_output | None | after executing this command, all outpts of type `nodevals` and `nodelist` will be in binary to 'filename' (and the rest to standard output), give 0 as filename parameter to revert to standard output | 1: filename: `string` |
 | distance | `int` | computes the distance from node 'source' to node 'target' | 2: source: `int` and target: `int` |
 | distances | `nodevals` | compute the distance from node 'source' to all other nodes | 1: source: `int`
 | est_dist_distri | `distri` | frequency of pairwise node-to-node distances (like 'dist_distri'), but now with a parameter 'samplesize' that can be set to a value between 0 and 1 to indicate the percentage of nodes to be sampled, or to a value greater than 1 to indicate that exactly that many nodes need to be sampled | 1: samplesize: `double` |
