@@ -60,7 +60,7 @@ Sometimes, parameters should be added, separated from the preceding command and 
 The *parameter* is of a particular type:
 
 * `string`: alphanumeric characters and punctuation, but no whitespace
-* `int`: an integer
+* `int`: an integer (or long integer)
 * `double` a number with decimals
 * `double` a number with decimals
 
